@@ -1,0 +1,30 @@
+{
+  "manifest_version": 2,
+  "name": "Google Docs Macro Authorization Helper",
+  "version": "1.0",
+  "description": "Automates authorization approval for Google Docs macros",
+  "author": "Dan Carden",
+  "homepage_url": "https://github.com/yourusername/approve-macro",
+  "browser_specific_settings": {
+    "gecko": {
+      "strict_min_version": "57.0"
+    }
+  },
+  "permissions": [
+    "activeTab",
+    "https://accounts.google.com/*",
+    "https://docs.google.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://accounts.google.com/*",
+        "https://docs.google.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
