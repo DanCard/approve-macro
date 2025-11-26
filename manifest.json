@@ -3,6 +3,12 @@
   "name": "Google Docs Macro Authorization Helper",
   "version": "1.0",
   "description": "Automates authorization approval for Google Docs macros",
+  "icons": {
+    "32": "icons/32x32.png",
+    "64": "icons/64x64.png",
+    "128": "icons/128x128.png",
+    "256": "icons/256x256.png"
+  },
   "author": "Dan Carden",
   "homepage_url": "https://github.com/yourusername/approve-macro",
   "browser_specific_settings": {
