@@ -13,7 +13,13 @@
   "homepage_url": "https://github.com/yourusername/approve-macro",
   "browser_specific_settings": {
     "gecko": {
-      "strict_min_version": "57.0"
+      "strict_min_version": "57.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ],
+        "optional": []
+      }
     }
   },
   "permissions": [

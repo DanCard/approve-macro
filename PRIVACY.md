@@ -35,7 +35,7 @@ These permissions are used solely for the automation functionality and do not en
 
 ## Open Source
 
-The complete source code is available for inspection. All functionality is transparent and can be verified.
+The complete source code is available for inspection. All functionality is transparent and can be verified.  https://github.com/DanCard/approve-macro
 
 ## Questions
 
